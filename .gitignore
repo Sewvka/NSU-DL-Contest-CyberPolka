@@ -1,0 +1,74 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+.venv/
+venv/
+ENV/
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# Data (Large files)
+data/*.parquet
+data/*.csv
+data/*.json
+!data/sample_submit.parquet  # Keep template if needed, or exclude all
+
+# Models and Weights
+models_weight/
+models_v5_final/
+models_v7_meta/
+models_cpu/
+models_lgbm_v4/
+models_v4_multi/
+*.cbm
+*.txt
+*.pth
+*.pkl
+*.model
+
+# Training Info
+catboost_info/
+lightning_logs/
+
+# Artifacts and Submissions
+artifacts/
+submissions/*.parquet
+submissions/*.json
+*.log
+
+# Folds and Indices
+folds/
+*.npy
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Environment variables
+.env
